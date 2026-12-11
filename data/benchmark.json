@@ -1,0 +1,48 @@
+{
+ "generatedAt": "2026-12-09T11:12:38.648Z",
+ "rowCount": 6975,
+ "uniqueBatchKeys": 6627,
+ "nPerCondition": 800,
+ "results": [
+  {
+   "condition": "clean batch (no OCR error)",
+   "positives": 800,
+   "recallExact": 1,
+   "recallUs": 1,
+   "flaggedUs": 0.57375,
+   "negatives": 800,
+   "fprExact": 0,
+   "fprUs": 0
+  },
+  {
+   "condition": "1 OCR character wrong",
+   "positives": 800,
+   "recallExact": 0.48125,
+   "recallUs": 0.995,
+   "flaggedUs": 0.56375,
+   "negatives": 800,
+   "fprExact": 0,
+   "fprUs": 0
+  },
+  {
+   "condition": "2 OCR characters wrong",
+   "positives": 800,
+   "recallExact": 0.235,
+   "recallUs": 0.99125,
+   "flaggedUs": 0.5425,
+   "negatives": 800,
+   "fprExact": 0,
+   "fprUs": 0
+  },
+  {
+   "condition": "3 OCR characters wrong",
+   "positives": 800,
+   "recallExact": 0.1,
+   "recallUs": 0.98375,
+   "flaggedUs": 0.56375,
+   "negatives": 800,
+   "fprExact": 0,
+   "fprUs": 0
+  }
+ ]
+}
